@@ -6,4 +6,6 @@ Our dataset consists of pictures of animals. We have ten images for each animal.
 **Confusion Matrix and Accuracy**
 
 This is the confusion matrix and accuracy obtained from our images
+
+
 ![](https://github.com/talha970/Lab-Assignments/blob/master/Lab-4/screens/Conf.PNG)
