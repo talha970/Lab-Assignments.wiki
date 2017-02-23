@@ -15,6 +15,10 @@ This is the confusion matrix and accuracy obtained from our images
 ![](https://github.com/talha970/Lab-Assignments/blob/master/Lab-5/Images/q2_2.png)
 
 **Question 3: Summary of the video**
+
+
 ![](https://github.com/talha970/Lab-Assignments/blob/master/Lab-5/Images/q3_1.png)
 
 ![](https://github.com/talha970/Lab-Assignments/blob/master/Lab-5/Images/q3_2.png)
+
+![](https://github.com/talha970/Lab-Assignments/blob/master/Lab-5/Images/q3_3.png)
