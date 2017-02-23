@@ -16,6 +16,7 @@ This is the confusion matrix and accuracy obtained from our images
 
 **Question 3: Summary of the video**
 
+User asks several questions about the summary and its contents. There are three intents in this agent. First one tells about the basic summary, second and third one tells about the specifics of the video.
 
 ![](https://github.com/talha970/Lab-Assignments/blob/master/Lab-5/Images/q3_1.png)
 
