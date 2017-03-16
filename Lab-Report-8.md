@@ -18,4 +18,4 @@ For the VR app the additional feature that I chose was the User input event hand
 
 Screenshots:
 
-![](https://github.com/talha970/Lab-Assignments/blob/master/Lab-8/Question2/screens/video.png)
+![](https://github.com/talha970/Lab-Assignments/blob/master/Lab-8/Question%202/screens/video.png)
