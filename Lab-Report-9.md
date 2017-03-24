@@ -5,7 +5,7 @@ airplane, automobile, bird, cat, deer, dog, frog, horse, ship, and truck.
 Screenshots:
 
 ![](https://github.com/talha970/Lab-Assignments/blob/master/Lab-9/Question%201/Screens/i1.png)
-![](https://github.com/talha970/Lab-Assignments/blob/master/Lab-9/Question1/Screens/i2.png)
-![](https://github.com/talha970/Lab-Assignments/blob/master/Lab-9/Question1/Screens/i3.png)
-![](https://github.com/talha970/Lab-Assignments/blob/master/Lab-9/Question1/Screens/i4.png)
-![](https://github.com/talha970/Lab-Assignments/blob/master/Lab-9/Question1/Screens/i5.png)
+![](https://github.com/talha970/Lab-Assignments/blob/master/Lab-9/Question%201/Screens/i2.png)
+![](https://github.com/talha970/Lab-Assignments/blob/master/Lab-9/Question%201/Screens/i3.png)
+![](https://github.com/talha970/Lab-Assignments/blob/master/Lab-9/Question%201/Screens/i4.png)
+![](https://github.com/talha970/Lab-Assignments/blob/master/Lab-9/Question%201/Screens/i5.png)
