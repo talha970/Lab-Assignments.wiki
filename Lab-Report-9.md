@@ -9,3 +9,10 @@ Screenshots:
 ![](https://github.com/talha970/Lab-Assignments/blob/master/Lab-9/Question%201/Screens/i3.png)
 ![](https://github.com/talha970/Lab-Assignments/blob/master/Lab-9/Question%201/Screens/i4.png)
 ![](https://github.com/talha970/Lab-Assignments/blob/master/Lab-9/Question%201/Screens/i5.png)
+
+Question 2:
+In question 2 we have different types of plants and trees from which we are differentiating. We can ask api.ai to show us pictures of trees or plants.
+
+Screenshots:
+
+![](https://github.com/talha970/Lab-Assignments/blob/master/Lab-9/Question%201/Screens/screen.PNG)
