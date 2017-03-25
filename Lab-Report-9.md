@@ -15,4 +15,4 @@ In question 2 we have different types of plants and trees from which we are diff
 
 Screenshots:
 
-![](https://github.com/talha970/Lab-Assignments/blob/master/Lab-9/Question%201/Screens/screen.PNG)
+![](https://github.com/talha970/Lab-Assignments/blob/master/Lab-9/Question%202/Screens/screen.PNG)
