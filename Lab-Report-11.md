@@ -3,15 +3,15 @@ For the first question some pictures from flickr were used along with their capt
 
 Screenshots:
 
-![](https://github.com/talha970/Lab-Assignments/blob/master/Lab-9/Question%201/Screens/i1.png)
-![](https://github.com/talha970/Lab-Assignments/blob/master/Lab-9/Question%201/Screens/i2.png)
-![](https://github.com/talha970/Lab-Assignments/blob/master/Lab-9/Question%201/Screens/i3.png)
-![](https://github.com/talha970/Lab-Assignments/blob/master/Lab-9/Question%201/Screens/i4.png)
-![](https://github.com/talha970/Lab-Assignments/blob/master/Lab-9/Question%201/Screens/i5.png)
+![](https://github.com/talha970/Lab-Assignments/blob/master/Lab-11/Question%201/Screens/output.PNG)
+![](https://github.com/talha970/Lab-Assignments/blob/master/Lab-11/Question%201/Screens/v1.PNG)
+![](https://github.com/talha970/Lab-Assignments/blob/master/Lab-11/Question%201/Screens/v2.PNG)
+![](https://github.com/talha970/Lab-Assignments/blob/master/Lab-11/Question%201/Screens/v3.PNG)
+![](https://github.com/talha970/Lab-Assignments/blob/master/Lab-11/Question%201/Screens/v4.PNG)
 
 **Question 2:**
 For the second question we were asked to make a conversation on api.ai that used tensor flow to classify. A web service was hosted on heroku which was then used as a web hook for api.ai application. The images used were of animals and were displayed through the output from tensorflow
 
 Screenshots:
 
-![](https://github.com/talha970/Lab-Assignments/blob/master/Lab-9/Question%202/Screens/screen.PNG)
+![](https://github.com/talha970/Lab-Assignments/blob/master/Lab-11/Question%202/Screens/dogs.png)
