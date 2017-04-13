@@ -1,4 +1,6 @@
 **Question 1:**
+
+
 For the first question some pictures from flickr were used along with their captions. The captions tell us more about the pictures. RNNs were used for their training. We were provided a pre trained model which was later changed to train our own images. The dataset used for this was just some images collected from google and then captioned later on. Later the accuracy and loss were reported by using graphs.
 
 Screenshots:
